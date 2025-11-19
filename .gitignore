@@ -1,0 +1,74 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled binaries
+mtfd
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Compiled libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+*.a
+*.lib
+*.la
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Test downloads
+test*.bin
+test*.iso
+test*.zip
+ubuntu*.iso
+*.tmp
+
+# Logs
+*.log
+
+# Core dumps
+core
+core.*
+
+# Package managers
+.conan/
+vcpkg_installed/
+
+# Temporary files
+*.bak
+*.orig
+*.rej
