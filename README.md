@@ -32,17 +32,6 @@ TOTAL    [███████████████████████�
 ✓ Download completed successfully!
 ```
 
-## Performance
-
-**Benchmark: Ubuntu 22.04.5 ISO (4.76 GB)**
-
-| Threads | Time | Speed | Network Utilization |
-|---------|------|-------|---------------------|
-| 1 thread | ~29 min | 2.76 MB/s | 31% |
-| 8 threads | **8.7 min** | **9.16 MB/s** | **102%** |
-
-**Result: 3.3x faster with multi-threading** 🚀
-
 ## Requirements
 
 ### System Requirements
